@@ -1,5 +1,5 @@
 {
-  "city_idx": 28,
+  "city_idx": 32,
   "seen": {
     "https://www.google.com/maps/place/Shinto+Bar+%26+Lounge/data=!4m7!3m6!1s0x47a6f81f1688f6af:0xd04915b22a1aeb98!8m2!3d51.3466704!4d12.3755216!16s%2Fg%2F1tdb_nxf!19sChIJr_aIFh_4pkcRmOsaKrIVSdA": {
       "status": "old"
@@ -252,6 +252,42 @@
     },
     "https://www.google.com/maps/place/Old%27s+Cool+Hip+Hop+Tanz+Club+e.V./data=!4m7!3m6!1s0x47aff7005d79370d:0x40870e196683fb9c!8m2!3d52.2705534!4d10.523596!16s%2Fg%2F11vwjl60rr!19sChIJDTd5XQD3r0cRnPuDZhkOh0A": {
       "status": "old"
+    },
+    "https://www.google.com/maps/place/Mobiler+Cocktailservice/data=!4m7!3m6!1s0x47baae11ab56efb5:0x545a6a62cb1d39d5!8m2!3d52.121837!4d9.9897611!16s%2Fg%2F1vfn5rt8!19sChIJte9WqxGuukcR1Tkdy2JqWlQ": {
+      "status": "old"
+    },
+    "https://www.google.com/maps/place/Sands+-+Vegas-Flair+in+Hildesheim/data=!4m7!3m6!1s0x47baaf3657013a69:0xdef3245a4c95dc1f!8m2!3d52.1555789!4d9.9551296!16s%2Fg%2F11w_t13_9v!19sChIJaToBVzavukcRH9yVTFok894": {
+      "status": "ok"
+    },
+    "https://www.google.com/maps/place/Bei+Heidi+-+Bremerhaven/data=!4m7!3m6!1s0x47b6b1a64a8f56d1:0xd74cc412acd8b4e7!8m2!3d53.5617014!4d8.5890871!16s%2Fg%2F11hdjcvymg!19sChIJ0VaPSqaxtkcR57TYrBLETNc": {
+      "status": "old"
+    },
+    "https://www.google.com/maps/place/GoldenHour+Bar+and+Lounge/data=!4m7!3m6!1s0x47baafe71e41755f:0xa4f42e0f3a455eab!8m2!3d52.1499314!4d9.9528149!16s%2Fg%2F11ykkrvct9!19sChIJX3VBHuevukcRq15FOg8u9KQ": {
+      "status": "ok"
+    },
+    "https://www.google.com/maps/place/Piano+Bar+im+Bergstr%C3%B6m/data=!4m7!3m6!1s0x47b1ddc54a8cac51:0x67e2569a3be18489!8m2!3d53.2503229!4d10.4131309!16s%2Fg%2F12hpww6zd!19sChIJUayMSsXdsUcRiYThO5pW4mc": {
+      "status": "old"
+    },
+    "https://www.google.com/maps/place/Cheers/data=!4m7!3m6!1s0x47b6b158b3e72591:0x6255f4ff17cc4655!8m2!3d53.529783!4d8.5928667!16s%2Fg%2F11k9lb8byf!19sChIJkSXns1ixtkcRVUbMF__0VWI": {
+      "status": "old"
+    },
+    "https://www.google.com/maps/place/Altdeutsche+Bierstube+-+Bremerhaven/data=!4m7!3m6!1s0x47b6b148a6c55247:0x87643330ac6e997e!8m2!3d53.52547!4d8.59642!16s%2Fg%2F11d_tsfdh1!19sChIJR1LFpkixtkcRfplurDAzZIc": {
+      "status": "old"
+    },
+    "https://www.google.com/maps/place/Smoke+and+Chill/data=!4m7!3m6!1s0x47b1dda0720a7049:0x6d24abd79de465e0!8m2!3d53.2471482!4d10.4071934!16s%2Fg%2F11whpfxkmk!19sChIJSXAKcqDdsUcR4GXknderJG0": {
+      "status": "ok"
+    },
+    "https://www.google.com/maps/place/Ohana+%7C+mobile+Cocktailbar/data=!4m7!3m6!1s0x2f2637b3b65db15:0x19ddffc1f63cc5ca!8m2!3d53.1769578!4d10.7025814!16s%2Fg%2F11x5wxpdjt!19sChIJFdtlO3tj8gIRysU89sH_3Rk": {
+      "status": "ok"
+    },
+    "https://www.google.com/maps/place/Apotheke+Die+Fabrik-Kneipe/data=!4m7!3m6!1s0x47baaf96242462c5:0x89350170fe3f485d!8m2!3d52.1616954!4d9.9574313!16s%2Fg%2F11pyz63p75!19sChIJxWIkJJavukcRXUg__nABNYk": {
+      "status": "old"
+    },
+    "https://www.google.com/maps/place/Gisi%27s+Hohe+Luft/data=!4m7!3m6!1s0x47b1ddd970a699af:0x85a4bd764b3e4255!8m2!3d53.2515449!4d10.4231779!16s%2Fg%2F11h9bnjhst!19sChIJr5mmcNndsUcRVUI-S3a9pIU": {
+      "status": "old"
+    },
+    "https://www.google.com/maps/place/Tap+Bar+-+Tapas+%26+Cocktails+L%C3%BCneburg/data=!4m7!3m6!1s0x47b1dd3f45678233:0xdf7b9d5cf7117c68!8m2!3d53.2510138!4d10.4123487!16s%2Fg%2F11yn3772d_!19sChIJM4JnRT_dsUcRaHwR91yde98": {
+      "status": "ok"
     }
   }
 }

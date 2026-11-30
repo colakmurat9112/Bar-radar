@@ -1,5 +1,5 @@
 {
-  "city_idx": 32,
+  "city_idx": 36,
   "seen": {
     "https://www.google.com/maps/place/Shinto+Bar+%26+Lounge/data=!4m7!3m6!1s0x47a6f81f1688f6af:0xd04915b22a1aeb98!8m2!3d51.3466704!4d12.3755216!16s%2Fg%2F1tdb_nxf!19sChIJr_aIFh_4pkcRmOsaKrIVSdA": {
       "status": "old"
@@ -288,6 +288,42 @@
     },
     "https://www.google.com/maps/place/Tap+Bar+-+Tapas+%26+Cocktails+L%C3%BCneburg/data=!4m7!3m6!1s0x47b1dd3f45678233:0xdf7b9d5cf7117c68!8m2!3d53.2510138!4d10.4123487!16s%2Fg%2F11yn3772d_!19sChIJM4JnRT_dsUcRaHwR91yde98": {
       "status": "ok"
+    },
+    "https://www.google.com/maps/place/Brunnenhof/data=!4m7!3m6!1s0x47957d7d3148f263:0x5225d9abed0ac627!8m2!3d49.7598355!4d6.6430333!16s%2Fg%2F11q8hs7ks1!19sChIJY_JIMX19lUcRJ8YK7avZJVI": {
+      "status": "old"
+    },
+    "https://www.google.com/maps/place/roxy,+ap%C3%A9ro+BAR/data=!4m7!3m6!1s0x47be7d004e2fe31d:0xedfa06085152aa5c!8m2!3d50.3499555!4d7.5953112!16s%2Fg%2F11z620yl90!19sChIJHeMvTgB9vkcRXKpSUQgG-u0": {
+      "status": "ok"
+    },
+    "https://www.google.com/maps/place/Le+Soleil/data=!4m7!3m6!1s0x47be7ca7cf0d746f:0x45bd37381502c429!8m2!3d50.3507586!4d7.5924678!16s%2Fg%2F11f3b95n83!19sChIJb3QNz6d8vkcRKcQCFTg3vUU": {
+      "status": "old"
+    },
+    "https://www.google.com/maps/place/Mirror+Cocktail+%26+Shisha+Lounge/data=!4m7!3m6!1s0x47c099000c5a86bd:0x54f70e48d640eeb9!8m2!3d50.7751757!4d6.0963353!16s%2Fg%2F11yzlz_7z8!19sChIJvYZaDACZwEcRue5A1kgO91Q": {
+      "status": "ok"
+    },
+    "https://www.google.com/maps/place/Cuv%C3%A9e+DIEHLs+Lounge/data=!4m7!3m6!1s0x47be7d5f9bf70db9:0xbc9666d48a20a5a9!8m2!3d50.3574264!4d7.6100339!16s%2Fg%2F11hnt3b1lw!19sChIJuQ33m199vkcRqaUgitRmlrw": {
+      "status": "old"
+    },
+    "https://www.google.com/maps/place/Old+Value/data=!4m7!3m6!1s0x47be7dd6064daddd:0xf55624e8072ce343!8m2!3d50.3615921!4d7.5951728!16s%2Fg%2F11vrjk_9jc!19sChIJ3a1NBtZ9vkcRQ-MsB-gkVvU": {
+      "status": "old"
+    },
+    "https://www.google.com/maps/place/Elephant+Bar+-+Aachen/data=!4m7!3m6!1s0x47c099d4cc5aa057:0xac1241574adfbb7c!8m2!3d50.7814126!4d6.0906858!16s%2Fg%2F11f789f51k!19sChIJV6BazNSZwEcRfLvfSldBEqw": {
+      "status": "old"
+    },
+    "https://www.google.com/maps/place/Wine+%26+More+by+Irfan/data=!4m7!3m6!1s0x47be7d475ba58291:0xf459af15f477888f!8m2!3d50.360263!4d7.602947!16s%2Fg%2F11m5nqp110!19sChIJkYKlW0d9vkcRj4h39BWvWfQ": {
+      "status": "ok"
+    },
+    "https://www.google.com/maps/place/Bar/data=!4m7!3m6!1s0x47c0997b40543543:0x1ccbc90d2a30bc48!8m2!3d50.77682!4d6.0843309!16s%2Fg%2F1pty0fvf0!19sChIJQzVUQHuZwEcRSLwwKg3Jyxw": {
+      "status": "filtered_out"
+    },
+    "https://www.google.com/maps/place/Porta+Bar/data=!4m7!3m6!1s0x47957d919b980d59:0x5f51b905329b0a93!8m2!3d49.7590644!4d6.6446451!16s%2Fg%2F11mlsc89pk!19sChIJWQ2Ym5F9lUcRkwqbMgW5UV8": {
+      "status": "ok"
+    },
+    "https://www.google.com/maps/place/MAXIM/data=!4m7!3m6!1s0x47be7cb08dd6247f:0xdbb9def11538fbdb!8m2!3d50.3621271!4d7.5936582!16s%2Fg%2F11j2yj0sxx!19sChIJfyTWjbB8vkcR2_s4FfHeuds": {
+      "status": "old"
+    },
+    "https://www.google.com/maps/place/SIEGFRIED+-+B%C3%BCro+%26+Bar/data=!4m7!3m6!1s0x47bee19821ac5ba3:0x4f65689a1a19ab46!8m2!3d50.7330011!4d7.089705!16s%2Fg%2F11b77wy0ym!19sChIJo1usIZjhvkcRRqsZGppoZU8": {
+      "status": "old"
     }
   }
 }

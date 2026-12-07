@@ -1,5 +1,5 @@
 {
-  "city_idx": 36,
+  "city_idx": 40,
   "seen": {
     "https://www.google.com/maps/place/Shinto+Bar+%26+Lounge/data=!4m7!3m6!1s0x47a6f81f1688f6af:0xd04915b22a1aeb98!8m2!3d51.3466704!4d12.3755216!16s%2Fg%2F1tdb_nxf!19sChIJr_aIFh_4pkcRmOsaKrIVSdA": {
       "status": "old"
@@ -324,6 +324,42 @@
     },
     "https://www.google.com/maps/place/SIEGFRIED+-+B%C3%BCro+%26+Bar/data=!4m7!3m6!1s0x47bee19821ac5ba3:0x4f65689a1a19ab46!8m2!3d50.7330011!4d7.089705!16s%2Fg%2F11b77wy0ym!19sChIJo1usIZjhvkcRRqsZGppoZU8": {
       "status": "old"
+    },
+    "https://www.google.com/maps/place/mint+bar.I+Wiesbaden/data=!4m7!3m6!1s0x47bdbf7b0ddc6975:0x2b2b35bfeabf8375!8m2!3d50.0789771!4d8.234254!16s%2Fg%2F11rhbrpdsx!19sChIJdWncDXu_vUcRdYO_6r81Kys": {
+      "status": "old"
+    },
+    "https://www.google.com/maps/place/Dante+Bar+%26+Lounge/data=!4m7!3m6!1s0x4797c153ec654f1b:0x8ad981046d60f30e!8m2!3d49.4180135!4d8.7567167!16s%2Fg%2F11vs_wwcb6!19sChIJG09l7FPBl0cRDvNgbQSB2Yo": {
+      "status": "old"
+    },
+    "https://www.google.com/maps/place/Green+Gorilla/data=!4m7!3m6!1s0x47bd710049ef59a3:0x52075e7949971231!8m2!3d49.8717851!4d8.6490709!16s%2Fg%2F11wb_6bm8c!19sChIJo1nvSQBxvUcRMRKXSXleB1I": {
+      "status": "old"
+    },
+    "https://www.google.com/maps/place/MOON/data=!4m7!3m6!1s0x4797c1b420c1d62d:0xfcd47e3620a445c7!8m2!3d49.4080712!4d8.6748983!16s%2Fg%2F11p5bv8csd!19sChIJLdbBILTBl0cRx0WkIDZ-1Pw": {
+      "status": "old"
+    },
+    "https://www.google.com/maps/place/CABOS+Wiesbaden+Bar+und+Kneipe+-+Wiesbaden/data=!4m7!3m6!1s0x47bdbf66974b9e0f:0xf7f0ffc5356be973!8m2!3d50.0737236!4d8.2319666!16s%2Fg%2F11f60xy8gk!19sChIJD55Ll2a_vUcRc-lrNcX_8Pc": {
+      "status": "old"
+    },
+    "https://www.google.com/maps/place/Das+Archiv/data=!4m7!3m6!1s0x47bd975e241e160f:0x6690353b40c94315!8m2!3d49.9976172!4d8.2662232!16s%2Fg%2F11kq2cw0_7!19sChIJDxYeJF6XvUcRFUPJQDs1kGY": {
+      "status": "old"
+    },
+    "https://www.google.com/maps/place/Lima/data=!4m7!3m6!1s0x47bd96e2cd9f1bb7:0x384868f177d67d52!8m2!3d50.0023035!4d8.2634473!16s%2Fg%2F11f01vjdks!19sChIJtxufzeKWvUcRUn3Wd_FoSDg": {
+      "status": "old"
+    },
+    "https://www.google.com/maps/place/Liebes+Lieschen/data=!4m7!3m6!1s0x47bd978bb2d40c35:0xbcd1ea08e0278bf8!8m2!3d49.9951905!4d8.267283!16s%2Fg%2F11trp5c4cr!19sChIJNQzUsouXvUcR-Isn4Ajq0bw": {
+      "status": "old"
+    },
+    "https://www.google.com/maps/place/Smoke+lounge+shisha+bar+-+Wiesbaden/data=!4m7!3m6!1s0x47bdbdbb24ca4e25:0x50daf2bea7b936fb!8m2!3d50.0732589!4d8.2386179!16s%2Fg%2F11y2cqksm4!19sChIJJU7KJLu9vUcR-za5p77y2lA": {
+      "status": "old"
+    },
+    "https://www.google.com/maps/place/Chez/data=!4m7!3m6!1s0x47bd70652207af43:0xadd882cdf5cfe1c6!8m2!3d49.871698!4d8.656631!16s%2Fg%2F11b5qs4dpb!19sChIJQ68HImVwvUcRxuHP9c2C2K0": {
+      "status": "old"
+    },
+    "https://www.google.com/maps/place/Labor+21+Cocktailbar+in+Darmstadt/data=!4m7!3m6!1s0x47bd7141248e08e7:0xf88e70079d413aab!8m2!3d49.8691498!4d8.6464018!16s%2Fg%2F11y30bv6px!19sChIJ5wiOJEFxvUcRqzpBnQdwjvg": {
+      "status": "filtered_out"
+    },
+    "https://www.google.com/maps/place/WINE%60s+Bar,+Bistro+%26+more/data=!4m7!3m6!1s0x4797c1038f77de71:0xfdfc5186a7515f54!8m2!3d49.4126227!4d8.7094977!16s%2Fg%2F11v0zws6s_!19sChIJcd53jwPBl0cRVF9Rp4ZR_P0": {
+      "status": "filtered_out"
     }
   }
 }

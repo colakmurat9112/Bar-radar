@@ -1,5 +1,5 @@
 {
-  "city_idx": 40,
+  "city_idx": 44,
   "seen": {
     "https://www.google.com/maps/place/Shinto+Bar+%26+Lounge/data=!4m7!3m6!1s0x47a6f81f1688f6af:0xd04915b22a1aeb98!8m2!3d51.3466704!4d12.3755216!16s%2Fg%2F1tdb_nxf!19sChIJr_aIFh_4pkcRmOsaKrIVSdA": {
       "status": "old"
@@ -360,6 +360,42 @@
     },
     "https://www.google.com/maps/place/WINE%60s+Bar,+Bistro+%26+more/data=!4m7!3m6!1s0x4797c1038f77de71:0xfdfc5186a7515f54!8m2!3d49.4126227!4d8.7094977!16s%2Fg%2F11v0zws6s_!19sChIJcd53jwPBl0cRVF9Rp4ZR_P0": {
       "status": "filtered_out"
+    },
+    "https://www.google.com/maps/place/SMKRS+LOUNGE/data=!4m7!3m6!1s0x47970710a2a860cd:0x709a86df22ce0235!8m2!3d49.0025462!4d8.4102136!16s%2Fg%2F11zf7cqscm!19sChIJzWCoohAHl0cRNQLOIt-GmnA": {
+      "status": "ok"
+    },
+    "https://www.google.com/maps/place/Urban+Bar/data=!4m7!3m6!1s0x479af79f28b8c2bd:0xda8e9ff82466b155!8m2!3d47.673708!4d9.1832693!16s%2Fg%2F11xf36x96t!19sChIJvcK4KJ_3mkcRVbFmJPifjto": {
+      "status": "ok"
+    },
+    "https://www.google.com/maps/place/Loft+Garden/data=!4m7!3m6!1s0x479af700d7998245:0xaf3af128a15ff0ad!8m2!3d47.6777252!4d9.1513752!16s%2Fg%2F11z_dm5h06!19sChIJRYKZ1wD3mkcRrfBfoSjxOq8": {
+      "status": "ok"
+    },
+    "https://www.google.com/maps/place/the+secret+bar/data=!4m7!3m6!1s0x47911d006604287d:0xa3a2c1ad552e72d3!8m2!3d47.9954551!4d7.8496743!16s%2Fg%2F11wmvck4jk!19sChIJfSgEZgAdkUcR03IuVa3BoqM": {
+      "status": "ok"
+    },
+    "https://www.google.com/maps/place/Mai+Tai/data=!4m7!3m6!1s0x479af728219f70e1:0xa64790d47318ab51!8m2!3d47.6742116!4d9.1835081!16s%2Fg%2F11rfm49gyq!19sChIJ4XCfISj3mkcRUasYc9SQR6Y": {
+      "status": "old"
+    },
+    "https://www.google.com/maps/place/Manhattan+Bar/data=!4m7!3m6!1s0x479af71d823d6bdd:0x5b3a9abbba90048d!8m2!3d47.6604025!4d9.1731057!16s%2Fg%2F1vvr55x9!19sChIJ3Ws9gh33mkcRjQSQuruaOls": {
+      "status": "old"
+    },
+    "https://www.google.com/maps/place/March%C3%A9+Caf%C3%A9+Cocktailbar+Shishabar/data=!4m7!3m6!1s0x4797cd396cf2693b:0x3bd852445b903363!8m2!3d49.4897331!4d8.4683995!16s%2Fg%2F11vx0lswm_!19sChIJO2nybDnNl0cRYzOQW0RS2Ds": {
+      "status": "ok"
+    },
+    "https://www.google.com/maps/place/Alph/data=!4m7!3m6!1s0x479af7cb93b12ab7:0x8900b24b3e0ae109!8m2!3d47.66366!4d9.1657318!16s%2Fg%2F11wxhdg50d!19sChIJtyqxk8v3mkcRCeEKPkuyAIk": {
+      "status": "ok"
+    },
+    "https://www.google.com/maps/place/Kaizen/data=!4m7!3m6!1s0x4797cd7678d6ac6d:0x6002930b2fed507e!8m2!3d49.4859427!4d8.4624022!16s%2Fg%2F11x1_qsd3c!19sChIJbazWeHbNl0cRflDtLwuTAmA": {
+      "status": "ok"
+    },
+    "https://www.google.com/maps/place/Stefan%27s/data=!4m7!3m6!1s0x4797cf005fe5fcd1:0xbac423bfbda15710!8m2!3d49.4869986!4d8.4781136!16s%2Fg%2F11xgjyylw7!19sChIJ0fzlXwDPl0cREFehvb8jxLo": {
+      "status": "ok"
+    },
+    "https://www.google.com/maps/place/Dayi%E2%80%99s+Lounge/data=!4m7!3m6!1s0x47911d8eeb56a099:0x1ee665c6e42de558!8m2!3d48.0159723!4d7.8552059!16s%2Fg%2F11nmhy8l2h!19sChIJmaBW644dkUcRWOUt5MZl5h4": {
+      "status": "old"
+    },
+    "https://www.google.com/maps/place/Red+Light+Bar+mannheim/data=!4m7!3m6!1s0x4797cd235055bc3f:0xd2fe75434ad33038!8m2!3d49.5028906!4d8.4612074!16s%2Fg%2F11q8gpxtcj!19sChIJP7xVUCPNl0cRODDTSkN1_tI": {
+      "status": "old"
     }
   }
 }
